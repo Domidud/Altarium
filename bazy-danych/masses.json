@@ -1,0 +1,201 @@
+[
+    {
+        "title": "Wszystkich \u015awi\u0119tych",
+        "time": "13:00",
+        "date": "2024-11-01",
+        "tasks": [
+            {
+                "personId": "2222",
+                "function": "Ceroferariusz",
+                "description": "Akolitka 2"
+            },
+            {
+                "personId": "2222",
+                "function": "Nawikulariusz",
+                "description": "\u0141\u00f3dka"
+            },
+            {
+                "personId": "1111",
+                "function": "Nawikulariusz",
+                "description": "\u0141\u00f3dka"
+            }
+        ]
+    },
+    {
+        "title": "Dzie\u0144 nauczyciela",
+        "time": "11:00",
+        "date": "2024-10-14",
+        "tasks": [
+            {
+                "personId": "2222",
+                "function": "Nawikulariusz",
+                "description": "\u0141\u00f3dka"
+            },
+            {
+                "personId": "3333",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            },
+            {
+                "personId": "4444",
+                "function": "Ceroferariusz",
+                "description": "Akolitka 1"
+            }
+        ]
+    },
+    {
+        "title": "Niedziela Okresu Zwyk\u0142ego",
+        "time": "21:00",
+        "date": "2024-10-13",
+        "tasks": [
+            {
+                "personId": "1111",
+                "function": "Ceroferariusz",
+                "description": "Akolitka 2"
+            }
+        ]
+    },
+    {
+        "title": "\u015awi\u0119to Niepodleg\u0142o\u015bci",
+        "time": "10:30",
+        "date": "2024-11-11",
+        "tasks": [
+            {
+                "personId": "1111",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            },
+            {
+                "personId": "2222",
+                "function": "Turyferariusz",
+                "description": "Kadzielnica"
+            },
+            {
+                "personId": "3333",
+                "function": "Nawikulariusz",
+                "description": " \u0141\u00f3dka"
+            }
+        ]
+    },
+    {
+        "title": "Niedziela Zwyk\u0142a",
+        "time": "10:30",
+        "date": "2024-11-17",
+        "tasks": [
+            {
+                "personId": "3333",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            },
+            {
+                "personId": "2222",
+                "function": "Turyferariusz",
+                "description": "Kadzielnica"
+            },
+            {
+                "personId": "1111",
+                "function": "Nawikulariusz",
+                "description": "\u0141\u00f3dka"
+            }
+        ]
+    },
+    {
+        "title": "II Niedziela Adwentu",
+        "time": "10:30",
+        "date": "2024-12-04",
+        "tasks": []
+    },
+    {
+        "title": "II Niedziela Adwentu",
+        "time": "10:30",
+        "date": "2024-12-08",
+        "tasks": [
+            {
+                "personId": "2222",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            },
+            {
+                "personId": "1111",
+                "function": "Tyruferariusz",
+                "description": "Kadzielnica"
+            }
+        ]
+    },
+    {
+        "title": "Msza roratnia",
+        "time": "06:30",
+        "date": "2024-12-14",
+        "tasks": [
+            {
+                "personId": "1111",
+                "function": "Nawikulariusz",
+                "description": "\u0141\u00f3dka"
+            },
+            {
+                "personId": "6666",
+                "function": "Turyferariusz",
+                "description": "Trybularz"
+            },
+            {
+                "personId": "7777",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            }
+        ]
+    },
+    {
+        "title": "Msza roratnia",
+        "time": "06:30",
+        "date": "2024-12-28",
+        "tasks": [
+            {
+                "personId": "1111",
+                "function": "Nawikulariusz",
+                "description": "\u0141\u00f3dka"
+            },
+            {
+                "personId": "6666",
+                "function": "Turyferariusz",
+                "description": "Trybularz"
+            },
+            {
+                "personId": "6666",
+                "function": "Turyferariusz",
+                "description": "Trybularz"
+            },
+            {
+                "personId": "6666",
+                "function": "Turyferariusz",
+                "description": "Trybularz"
+            },
+            {
+                "personId": "6666",
+                "function": "Turyferariusz",
+                "description": "Trybularz"
+            },
+            {
+                "personId": "6666",
+                "function": "Turyferariusz",
+                "description": "Trybularz"
+            },
+            {
+                "personId": "7777",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            }
+        ]
+    },
+    {
+        "title": "Msza roratnia",
+        "time": "06:30",
+        "date": "2024-12-15",
+        "tasks": [
+            {
+                "personId": "7777",
+                "function": "Krucyferariusz",
+                "description": "Krzy\u017c"
+            }
+        ]
+    }
+]

@@ -1,0 +1,258 @@
+[
+    {
+        "name": "Micha\u0142",
+        "surname": "Pajor",
+        "birthdate": "2007-05-12",
+        "function": "Ceremoniarz",
+        "pin": "0512",
+        "points": 8,
+        "dutyDay": "Poniedzia\u0142ek",
+        "group": "Grupa 1",
+        "currentHour": "10:30",
+        "wakacje": "",
+        "informacje": [
+            {
+                "label": "Telefon",
+                "value": "602 775 239"
+            },
+            {
+                "label": "E-mail",
+                "value": "pajorm@icloud.com"
+            },
+            {
+                "label": "Adres",
+                "value": "Sechna 136"
+            },
+            {
+                "label": "Imi\u0119 i nazwisko matki",
+                "value": "Ma\u0142gorzata Pajor"
+            },
+            {
+                "label": "Imi\u0119 i nazwisko ojca",
+                "value": "Micha\u0142 Pajor"
+            },
+            {
+                "label": "E-mail matki",
+                "value": "pajorm@wp.pl"
+            },
+            {
+                "label": "E-mail ojca",
+                "value": "e.mpdachy@gamil.com"
+            },
+            {
+                "label": "Telefon matki",
+                "value": "666 260 268"
+            },
+            {
+                "label": "Telefon ojca",
+                "value": "692 156 338"
+            },
+            {
+                "label": "Numer legitymacji",
+                "value": "12345678"
+            },
+            {
+                "label": "Stanowisko LSO",
+                "value": "Prezes"
+            }
+        ],
+        "attendance": [
+            {
+                "date": "2025-08-03T07:00:00.000Z",
+                "points": 3
+            },
+            {
+                "date": "2025-08-03T13:00:00.000Z",
+                "points": 2
+            }
+        ],
+        "absences": [
+            {
+                "date": "2025-08-18",
+                "points": -3
+            }
+        ],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    },
+    {
+        "name": "Bart\u0142omiej",
+        "surname": "Pajor",
+        "birthdate": "2009-02-22",
+        "function": "Lektor",
+        "pin": "1234",
+        "points": 3,
+        "dutyDay": "Wtorek",
+        "group": "Sta\u0142e 10:30",
+        "currentHour": "10:30",
+        "wakacje": "",
+        "informacje": [],
+        "attendance": [
+            {
+                "date": "2025-08-03T07:30:00.000Z",
+                "points": 3
+            },
+            {
+                "date": "2025-08-15T21:02:55.765Z",
+                "points": 0
+            }
+        ],
+        "absences": [],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    },
+    {
+        "name": "Karol",
+        "surname": "Che\u0142mecki ",
+        "birthdate": "2008-03-07",
+        "function": "Ministrant",
+        "pin": "6544",
+        "points": 1,
+        "dutyDay": "\u015aroda",
+        "group": "Honorowy",
+        "currentHour": "Dowolna godzina",
+        "wakacje": "",
+        "informacje": [],
+        "attendance": [
+            {
+                "date": "2025-08-03T08:00:00.000Z",
+                "points": 1
+            }
+        ],
+        "absences": [],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    },
+    {
+        "name": "Sabastian",
+        "surname": "Durda",
+        "birthdate": "2010-05-04",
+        "function": "Aspirant",
+        "pin": "7456",
+        "points": 2,
+        "dutyDay": "Brak obowi\u0105zkowego dnia",
+        "group": "",
+        "currentHour": "Brak",
+        "wakacje": "",
+        "informacje": [],
+        "attendance": [
+            {
+                "date": "2025-08-03T12:56:00.000Z",
+                "points": 0
+            },
+            {
+                "date": "2025-08-18T13:26:06.978Z",
+                "points": 2
+            }
+        ],
+        "absences": [],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    },
+    {
+        "name": "Jan ",
+        "surname": "Dro\u017cd\u017c",
+        "birthdate": "2006-04-05",
+        "function": "Aspirant",
+        "pin": "5454",
+        "points": -1,
+        "dutyDay": "\u015aroda",
+        "group": "Grupa 2",
+        "currentHour": "15:00",
+        "wakacje": "",
+        "informacje": [],
+        "attendance": [
+            {
+                "date": "2025-08-18T13:23:50.929Z",
+                "points": 2
+            }
+        ],
+        "absences": [
+            {
+                "date": "2025-08-03",
+                "points": -3
+            }
+        ],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    },
+    {
+        "name": "Kacper",
+        "surname": "Ko\u0142odziej",
+        "birthdate": "2007-04-21",
+        "function": "Aspirant",
+        "pin": "1823",
+        "points": 0,
+        "dutyDay": "",
+        "group": "",
+        "currentHour": "",
+        "wakacje": "",
+        "informacje": [],
+        "attendance": [],
+        "absences": [],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    },
+    {
+        "name": "Dominik",
+        "surname": "Duda",
+        "birthdate": "2005-09-23",
+        "function": "Ceremoniarz",
+        "pin": "2345",
+        "points": 0,
+        "dutyDay": "",
+        "group": "",
+        "currentHour": "",
+        "wakacje": "",
+        "informacje": [
+            {
+                "label": "E-mail",
+                "value": "dominik@duda"
+            },
+            {
+                "label": "Telefon",
+                "value": "123 456 789"
+            },
+            {
+                "label": "Adres",
+                "value": "Ujanowice 123"
+            },
+            {
+                "label": "Imi\u0119 i nazwisko matki",
+                "value": "Lucyna Duda"
+            },
+            {
+                "label": "Imi\u0119 i nazwisko ojca",
+                "value": "Piotr Duda"
+            },
+            {
+                "label": "E-mail matki",
+                "value": "email@poczta"
+            },
+            {
+                "label": "E-mail ojca",
+                "value": "poczta@o2.pl"
+            },
+            {
+                "label": "Telefon matki",
+                "value": "123 234 234"
+            },
+            {
+                "label": "Telefon ojca",
+                "value": "123 123 123"
+            },
+            {
+                "label": "Numer legitymacji",
+                "value": "12345678"
+            },
+            {
+                "label": "Stanowisko LSO",
+                "value": "Prezes"
+            }
+        ],
+        "attendance": [],
+        "absences": [],
+        "nabozenstwa": [],
+        "pointsEntries": []
+    }
+]

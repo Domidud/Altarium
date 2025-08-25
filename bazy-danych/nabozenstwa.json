@@ -1,0 +1,55 @@
+[
+    {
+        "name": "Maj\u00f3wka",
+        "days": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+        ],
+        "startDate": "2025-05-01",
+        "endDate": "2025-05-31",
+        "id": "25"
+    },
+    {
+        "name": "Droga Krzy\u017cowa",
+        "days": [
+            "friday",
+            "sunday"
+        ],
+        "startDate": "2025-03-05",
+        "endDate": "2025-04-17",
+        "id": "81"
+    },
+    {
+        "name": "Gorzkie \u017bale",
+        "days": [
+            "wednesday"
+        ],
+        "startDate": "2025-03-02",
+        "endDate": "2025-04-22",
+        "id": "62"
+    },
+    {
+        "name": "R\u00f3\u017caniec",
+        "days": [
+            "wednesday",
+            "thursday"
+        ],
+        "startDate": "2025-01-21",
+        "endDate": "2025-01-31",
+        "id": "48"
+    },
+    {
+        "name": "Nabo\u017ce\u0144stwo wakacyjne",
+        "days": [
+            "sunday"
+        ],
+        "startDate": "2025-08-01",
+        "endDate": "2025-08-31",
+        "id": "24"
+    }
+]

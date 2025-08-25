@@ -1,0 +1,66 @@
+{
+    "2025-01-10": {
+        "date": "2025-01-10",
+        "status": "inProgress",
+        "notatka": "",
+        "opis": "Brak opisu.",
+        "tytul": "II Tydzie\u0144 po Narodzeniu Pa\u0144skim",
+        "godzinyMszy": "Brak informacji o godzinach mszy."
+    },
+    "2025-01-09": {
+        "date": "2025-01-09",
+        "status": "inProgress",
+        "notatka": "",
+        "opis": "Brak opisu.",
+        "tytul": "Brak tytu\u0142u",
+        "godzinyMszy": "Brak informacji o godzinach mszy."
+    },
+    "2025-01-01": {
+        "date": "2025-01-01",
+        "status": "done",
+        "notatka": "",
+        "opis": "S\u0142u\u017cenia wed\u0142ug porz\u0105dku powszedniego",
+        "tytul": "\u26aa \u015awi\u0119tej Bo\u017cej Rodzicielki Maryi",
+        "godzinyMszy": "7:00, 10:30, 15:00"
+    },
+    "2025-01-11": {
+        "date": "2025-01-11",
+        "status": "inProgress",
+        "notatka": "\n1. Usprawiedliwienie: Karol Pajor \nMicha\u0142 Pajor",
+        "opis": "S\u0142u\u017cenia wed\u0142ug porz\u0105dku powszedniego",
+        "tytul": "\u26aa Sobota po Objawieniu Pa\u0144skim",
+        "godzinyMszy": "6:30"
+    },
+    "2025-03-01": {
+        "date": "2025-03-01",
+        "status": "todo",
+        "notatka": "",
+        "opis": "Pierwsza Sobota Miesi\u0105ca",
+        "tytul": "\u26aa Naj\u015bwi\u0119tszej Maryi Panny",
+        "godzinyMszy": "6:30"
+    },
+    "2025-07-29": {
+        "date": "2025-07-29",
+        "status": "done",
+        "notatka": "",
+        "opis": "Brak opisu.",
+        "tytul": "Brak tytu\u0142u",
+        "godzinyMszy": "Brak informacji o godzinach mszy."
+    },
+    "2025-08-02": {
+        "date": "2025-08-02",
+        "status": "done",
+        "notatka": "",
+        "opis": "Brak opisu.",
+        "tytul": "Brak tytu\u0142u",
+        "godzinyMszy": "Brak informacji o godzinach mszy."
+    },
+    "2025-08-03": {
+        "date": "2025-08-03",
+        "status": "inProgress",
+        "notatka": "",
+        "opis": "Brak opisu.",
+        "tytul": "\ud83d\udfe2 XVIII Niedziela Zwyk\u0142a",
+        "godzinyMszy": "6:30"
+    }
+}
